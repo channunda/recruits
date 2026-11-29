@@ -76,3 +76,5 @@ pnpm start
 | `pnpm start` | 프로덕션 서버 실행 |
 
 현재 `package.json`에는 lint 또는 test 스크립트가 정의되어 있지 않습니다.
+
+
